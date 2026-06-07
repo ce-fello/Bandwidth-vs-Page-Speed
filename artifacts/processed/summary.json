@@ -1,0 +1,1336 @@
+{
+  "speed_rows": [
+    {
+      "run": 1,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 4.056139542,
+      "mbps": 98.61593662104832,
+      "started_at_utc": "2026-06-07T18:48:26.210106Z"
+    },
+    {
+      "run": 2,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 3.840735542,
+      "mbps": 104.14671763411926,
+      "started_at_utc": "2026-06-07T18:48:32.267706Z"
+    },
+    {
+      "run": 3,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 3.792677875,
+      "mbps": 105.46637842266001,
+      "started_at_utc": "2026-06-07T18:48:38.109655Z"
+    },
+    {
+      "run": 4,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 4.0128945,
+      "mbps": 99.6786733366651,
+      "started_at_utc": "2026-06-07T18:48:43.903571Z"
+    },
+    {
+      "run": 5,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 4.713567917,
+      "mbps": 84.86140584871094,
+      "started_at_utc": "2026-06-07T18:48:49.917787Z"
+    },
+    {
+      "run": 6,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 4.151965666,
+      "mbps": 96.33991034067478,
+      "started_at_utc": "2026-06-07T18:48:56.632575Z"
+    },
+    {
+      "run": 7,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 4.419618375,
+      "mbps": 90.50555185095592,
+      "started_at_utc": "2026-06-07T18:49:02.785903Z"
+    },
+    {
+      "run": 8,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 3.769155708,
+      "mbps": 106.12456236578487,
+      "started_at_utc": "2026-06-07T18:49:09.206759Z"
+    },
+    {
+      "run": 9,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 3.986476875,
+      "mbps": 100.33922497041952,
+      "started_at_utc": "2026-06-07T18:49:14.977174Z"
+    },
+    {
+      "run": 10,
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "bytes": 50000000,
+      "seconds": 3.849609209,
+      "mbps": 103.90665085298532,
+      "started_at_utc": "2026-06-07T18:49:20.964896Z"
+    }
+  ],
+  "page_rows": [
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 1,
+      "started_at_utc": "2026-06-07T19:01:43.566672Z",
+      "bytes_encoded": 307131,
+      "seconds": 3.5930714999999998,
+      "requests": 14,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 1
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 2,
+      "started_at_utc": "2026-06-07T19:01:49.868254Z",
+      "bytes_encoded": 306893,
+      "seconds": 3.555590875,
+      "requests": 14,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 1
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 3,
+      "started_at_utc": "2026-06-07T19:01:55.980617Z",
+      "bytes_encoded": 123671,
+      "seconds": 2.9041376249999997,
+      "requests": 10,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 0
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 4,
+      "started_at_utc": "2026-06-07T19:02:01.448413Z",
+      "bytes_encoded": 123384,
+      "seconds": 2.807210375,
+      "requests": 10,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 0
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 5,
+      "started_at_utc": "2026-06-07T19:02:06.793283Z",
+      "bytes_encoded": 307231,
+      "seconds": 3.579206583,
+      "requests": 14,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 1
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 6,
+      "started_at_utc": "2026-06-07T19:02:12.905463Z",
+      "bytes_encoded": 122296,
+      "seconds": 2.8153460839999997,
+      "requests": 10,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 0
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 7,
+      "started_at_utc": "2026-06-07T19:02:18.234262Z",
+      "bytes_encoded": 306944,
+      "seconds": 3.399873333,
+      "requests": 14,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 1
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 8,
+      "started_at_utc": "2026-06-07T19:02:24.151821Z",
+      "bytes_encoded": 122593,
+      "seconds": 2.704201834,
+      "requests": 10,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 0
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 9,
+      "started_at_utc": "2026-06-07T19:02:29.337083Z",
+      "bytes_encoded": 122803,
+      "seconds": 2.6897508329999997,
+      "requests": 10,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 0
+    },
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "run": 10,
+      "started_at_utc": "2026-06-07T19:02:34.534001Z",
+      "bytes_encoded": 307342,
+      "seconds": 3.430291083,
+      "requests": 14,
+      "origins": [
+        "https://www.dfki.de",
+        "https://challenges.cloudflare.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 1
+    },
+    {
+      "site": "wikipedia",
+      "url": "https://www.wikipedia.org/",
+      "split": "train",
+      "run": 1,
+      "started_at_utc": "2026-06-07T19:02:40.478195Z",
+      "bytes_encoded": 266858,
+      "seconds": 2.689955791,
+      "requests": 11,
+      "origins": [
+        "https://www.wikipedia.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "wikipedia",
+      "url": "https://www.wikipedia.org/",
+      "split": "train",
+      "run": 2,
+      "started_at_utc": "2026-06-07T19:02:45.645234Z",
+      "bytes_encoded": 267204,
+      "seconds": 2.556763083,
+      "requests": 11,
+      "origins": [
+        "https://www.wikipedia.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "wikipedia",
+      "url": "https://www.wikipedia.org/",
+      "split": "train",
+      "run": 3,
+      "started_at_utc": "2026-06-07T19:02:50.731139Z",
+      "bytes_encoded": 267204,
+      "seconds": 2.65819275,
+      "requests": 11,
+      "origins": [
+        "https://www.wikipedia.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "wikipedia",
+      "url": "https://www.wikipedia.org/",
+      "split": "train",
+      "run": 4,
+      "started_at_utc": "2026-06-07T19:02:55.870655Z",
+      "bytes_encoded": 267204,
+      "seconds": 2.54076775,
+      "requests": 11,
+      "origins": [
+        "https://www.wikipedia.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "wikipedia",
+      "url": "https://www.wikipedia.org/",
+      "split": "train",
+      "run": 5,
+      "started_at_utc": "2026-06-07T19:03:00.922166Z",
+      "bytes_encoded": 266858,
+      "seconds": 2.695956792,
+      "requests": 11,
+      "origins": [
+        "https://www.wikipedia.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "python",
+      "url": "https://www.python.org/",
+      "split": "train",
+      "run": 1,
+      "started_at_utc": "2026-06-07T19:03:06.1344Z",
+      "bytes_encoded": 769626,
+      "seconds": 3.122475833,
+      "requests": 30,
+      "origins": [
+        "https://www.python.org",
+        "https://analytics.python.org",
+        "https://media.ethicalads.io",
+        "https://ajax.googleapis.com",
+        "https://console.python.org",
+        "https://2p66nmmycsj3.statuspage.io"
+      ],
+      "origin_count": 6,
+      "failed_requests": 4
+    },
+    {
+      "site": "python",
+      "url": "https://www.python.org/",
+      "split": "train",
+      "run": 2,
+      "started_at_utc": "2026-06-07T19:03:11.775672Z",
+      "bytes_encoded": 778197,
+      "seconds": 3.5165705000000003,
+      "requests": 30,
+      "origins": [
+        "https://analytics.python.org",
+        "https://media.ethicalads.io",
+        "https://ajax.googleapis.com",
+        "https://console.python.org",
+        "https://2p66nmmycsj3.statuspage.io",
+        "https://www.python.org"
+      ],
+      "origin_count": 6,
+      "failed_requests": 3
+    },
+    {
+      "site": "python",
+      "url": "https://www.python.org/",
+      "split": "train",
+      "run": 3,
+      "started_at_utc": "2026-06-07T19:03:17.751581Z",
+      "bytes_encoded": 526574,
+      "seconds": 2.958734292,
+      "requests": 26,
+      "origins": [
+        "https://www.python.org",
+        "https://analytics.python.org",
+        "https://media.ethicalads.io",
+        "https://ajax.googleapis.com",
+        "https://console.python.org",
+        "https://2p66nmmycsj3.statuspage.io"
+      ],
+      "origin_count": 6,
+      "failed_requests": 3
+    },
+    {
+      "site": "python",
+      "url": "https://www.python.org/",
+      "split": "train",
+      "run": 4,
+      "started_at_utc": "2026-06-07T19:03:23.256215Z",
+      "bytes_encoded": 811924,
+      "seconds": 3.775007084,
+      "requests": 30,
+      "origins": [
+        "https://analytics.python.org",
+        "https://media.ethicalads.io",
+        "https://ajax.googleapis.com",
+        "https://console.python.org",
+        "https://2p66nmmycsj3.statuspage.io",
+        "https://www.python.org"
+      ],
+      "origin_count": 6,
+      "failed_requests": 2
+    },
+    {
+      "site": "python",
+      "url": "https://www.python.org/",
+      "split": "train",
+      "run": 5,
+      "started_at_utc": "2026-06-07T19:03:29.53393Z",
+      "bytes_encoded": 778135,
+      "seconds": 3.372394459,
+      "requests": 30,
+      "origins": [
+        "https://console.python.org",
+        "https://2p66nmmycsj3.statuspage.io",
+        "https://www.python.org",
+        "https://analytics.python.org",
+        "https://media.ethicalads.io",
+        "https://ajax.googleapis.com"
+      ],
+      "origin_count": 6,
+      "failed_requests": 3
+    },
+    {
+      "site": "example",
+      "url": "https://example.com/",
+      "split": "train",
+      "run": 1,
+      "started_at_utc": "2026-06-07T19:03:35.450478Z",
+      "bytes_encoded": 184671,
+      "seconds": 3.12704375,
+      "requests": 6,
+      "origins": [
+        "https://example.com"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "example",
+      "url": "https://example.com/",
+      "split": "train",
+      "run": 2,
+      "started_at_utc": "2026-06-07T19:03:41.138552Z",
+      "bytes_encoded": 184671,
+      "seconds": 2.470326375,
+      "requests": 6,
+      "origins": [
+        "https://example.com"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "example",
+      "url": "https://example.com/",
+      "split": "train",
+      "run": 3,
+      "started_at_utc": "2026-06-07T19:03:46.101657Z",
+      "bytes_encoded": 184670,
+      "seconds": 2.4817255,
+      "requests": 6,
+      "origins": [
+        "https://example.com"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "example",
+      "url": "https://example.com/",
+      "split": "train",
+      "run": 4,
+      "started_at_utc": "2026-06-07T19:03:51.110255Z",
+      "bytes_encoded": 184694,
+      "seconds": 2.444245458,
+      "requests": 6,
+      "origins": [
+        "https://example.com"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "example",
+      "url": "https://example.com/",
+      "split": "train",
+      "run": 5,
+      "started_at_utc": "2026-06-07T19:03:56.022562Z",
+      "bytes_encoded": 184695,
+      "seconds": 2.44731425,
+      "requests": 6,
+      "origins": [
+        "https://example.com"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "rust",
+      "url": "https://www.rust-lang.org/",
+      "split": "test",
+      "run": 1,
+      "started_at_utc": "2026-06-07T19:04:01.007057Z",
+      "bytes_encoded": 319131,
+      "seconds": 3.315923334,
+      "requests": 30,
+      "origins": [
+        "https://www.rust-lang.org",
+        "https://rust-lang.org"
+      ],
+      "origin_count": 2,
+      "failed_requests": 2
+    },
+    {
+      "site": "rust",
+      "url": "https://www.rust-lang.org/",
+      "split": "test",
+      "run": 2,
+      "started_at_utc": "2026-06-07T19:04:06.82644Z",
+      "bytes_encoded": 318528,
+      "seconds": 3.186386125,
+      "requests": 29,
+      "origins": [
+        "https://www.rust-lang.org",
+        "https://rust-lang.org"
+      ],
+      "origin_count": 2,
+      "failed_requests": 2
+    },
+    {
+      "site": "rust",
+      "url": "https://www.rust-lang.org/",
+      "split": "test",
+      "run": 3,
+      "started_at_utc": "2026-06-07T19:04:12.538695Z",
+      "bytes_encoded": 318479,
+      "seconds": 3.189680583,
+      "requests": 29,
+      "origins": [
+        "https://www.rust-lang.org",
+        "https://rust-lang.org"
+      ],
+      "origin_count": 2,
+      "failed_requests": 2
+    },
+    {
+      "site": "rust",
+      "url": "https://www.rust-lang.org/",
+      "split": "test",
+      "run": 4,
+      "started_at_utc": "2026-06-07T19:04:18.269445Z",
+      "bytes_encoded": 318503,
+      "seconds": 3.177919416,
+      "requests": 29,
+      "origins": [
+        "https://www.rust-lang.org",
+        "https://rust-lang.org"
+      ],
+      "origin_count": 2,
+      "failed_requests": 2
+    },
+    {
+      "site": "rust",
+      "url": "https://www.rust-lang.org/",
+      "split": "test",
+      "run": 5,
+      "started_at_utc": "2026-06-07T19:04:23.94941Z",
+      "bytes_encoded": 318505,
+      "seconds": 3.1769555,
+      "requests": 29,
+      "origins": [
+        "https://www.rust-lang.org",
+        "https://rust-lang.org"
+      ],
+      "origin_count": 2,
+      "failed_requests": 2
+    },
+    {
+      "site": "kernel",
+      "url": "https://www.kernel.org/",
+      "split": "test",
+      "run": 1,
+      "started_at_utc": "2026-06-07T19:04:29.683045Z",
+      "bytes_encoded": 97604,
+      "seconds": 1.6340646250000002,
+      "requests": 15,
+      "origins": [
+        "https://www.kernel.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 0
+    },
+    {
+      "site": "kernel",
+      "url": "https://www.kernel.org/",
+      "split": "test",
+      "run": 2,
+      "started_at_utc": "2026-06-07T19:04:33.87251Z",
+      "bytes_encoded": 281593,
+      "seconds": 2.5345515,
+      "requests": 19,
+      "origins": [
+        "https://www.kernel.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "kernel",
+      "url": "https://www.kernel.org/",
+      "split": "test",
+      "run": 3,
+      "started_at_utc": "2026-06-07T19:04:38.900167Z",
+      "bytes_encoded": 281585,
+      "seconds": 2.935012083,
+      "requests": 19,
+      "origins": [
+        "https://www.kernel.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "kernel",
+      "url": "https://www.kernel.org/",
+      "split": "test",
+      "run": 4,
+      "started_at_utc": "2026-06-07T19:04:44.36623Z",
+      "bytes_encoded": 282847,
+      "seconds": 2.708616292,
+      "requests": 19,
+      "origins": [
+        "https://www.kernel.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "kernel",
+      "url": "https://www.kernel.org/",
+      "split": "test",
+      "run": 5,
+      "started_at_utc": "2026-06-07T19:04:49.581967Z",
+      "bytes_encoded": 281585,
+      "seconds": 2.926167167,
+      "requests": 19,
+      "origins": [
+        "https://www.kernel.org"
+      ],
+      "origin_count": 1,
+      "failed_requests": 1
+    },
+    {
+      "site": "iana",
+      "url": "https://www.iana.org/",
+      "split": "test",
+      "run": 1,
+      "started_at_utc": "2026-06-07T19:04:54.983661Z",
+      "bytes_encoded": 2460747,
+      "seconds": 6.468528833,
+      "requests": 21,
+      "origins": [
+        "https://clients1.google.com",
+        "https://ep1.adtrafficquality.google",
+        "https://www.iana.org",
+        "https://cse.google.com",
+        "https://www.google.com"
+      ],
+      "origin_count": 5,
+      "failed_requests": 4
+    },
+    {
+      "site": "iana",
+      "url": "https://www.iana.org/",
+      "split": "test",
+      "run": 2,
+      "started_at_utc": "2026-06-07T19:05:03.994001Z",
+      "bytes_encoded": 2460745,
+      "seconds": 4.683545,
+      "requests": 21,
+      "origins": [
+        "https://www.iana.org",
+        "https://cse.google.com",
+        "https://www.google.com",
+        "https://clients1.google.com",
+        "https://ep1.adtrafficquality.google"
+      ],
+      "origin_count": 5,
+      "failed_requests": 4
+    },
+    {
+      "site": "iana",
+      "url": "https://www.iana.org/",
+      "split": "test",
+      "run": 3,
+      "started_at_utc": "2026-06-07T19:05:11.225489Z",
+      "bytes_encoded": 2288011,
+      "seconds": 4.878904792,
+      "requests": 12,
+      "origins": [
+        "https://www.iana.org",
+        "https://cse.google.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 3
+    },
+    {
+      "site": "iana",
+      "url": "https://www.iana.org/",
+      "split": "test",
+      "run": 4,
+      "started_at_utc": "2026-06-07T19:05:18.634915Z",
+      "bytes_encoded": 2104151,
+      "seconds": 3.562461167,
+      "requests": 8,
+      "origins": [
+        "https://cse.google.com",
+        "https://www.iana.org"
+      ],
+      "origin_count": 2,
+      "failed_requests": 2
+    },
+    {
+      "site": "iana",
+      "url": "https://www.iana.org/",
+      "split": "test",
+      "run": 5,
+      "started_at_utc": "2026-06-07T19:05:24.673473Z",
+      "bytes_encoded": 2288016,
+      "seconds": 4.64345175,
+      "requests": 12,
+      "origins": [
+        "https://www.iana.org",
+        "https://cse.google.com"
+      ],
+      "origin_count": 2,
+      "failed_requests": 3
+    }
+  ],
+  "speed_runs_table": [
+    {
+      "run": 1,
+      "bytes_mb": 50,
+      "seconds": 4.056139542,
+      "mbps": 98.61593662104832
+    },
+    {
+      "run": 2,
+      "bytes_mb": 50,
+      "seconds": 3.840735542,
+      "mbps": 104.14671763411926
+    },
+    {
+      "run": 3,
+      "bytes_mb": 50,
+      "seconds": 3.792677875,
+      "mbps": 105.46637842266001
+    },
+    {
+      "run": 4,
+      "bytes_mb": 50,
+      "seconds": 4.0128945,
+      "mbps": 99.6786733366651
+    },
+    {
+      "run": 5,
+      "bytes_mb": 50,
+      "seconds": 4.713567917,
+      "mbps": 84.86140584871094
+    },
+    {
+      "run": 6,
+      "bytes_mb": 50,
+      "seconds": 4.151965666,
+      "mbps": 96.33991034067478
+    },
+    {
+      "run": 7,
+      "bytes_mb": 50,
+      "seconds": 4.419618375,
+      "mbps": 90.50555185095592
+    },
+    {
+      "run": 8,
+      "bytes_mb": 50,
+      "seconds": 3.769155708,
+      "mbps": 106.12456236578487
+    },
+    {
+      "run": 9,
+      "bytes_mb": 50,
+      "seconds": 3.986476875,
+      "mbps": 100.33922497041952
+    },
+    {
+      "run": 10,
+      "bytes_mb": 50,
+      "seconds": 3.849609209,
+      "mbps": 103.90665085298532
+    }
+  ],
+  "target_runs_table": [
+    {
+      "run": 1,
+      "bytes_mb": 0.307131,
+      "seconds": 3.5930714999999998,
+      "requests": 14,
+      "origin_count": 2
+    },
+    {
+      "run": 2,
+      "bytes_mb": 0.306893,
+      "seconds": 3.555590875,
+      "requests": 14,
+      "origin_count": 2
+    },
+    {
+      "run": 3,
+      "bytes_mb": 0.123671,
+      "seconds": 2.9041376249999997,
+      "requests": 10,
+      "origin_count": 2
+    },
+    {
+      "run": 4,
+      "bytes_mb": 0.123384,
+      "seconds": 2.807210375,
+      "requests": 10,
+      "origin_count": 2
+    },
+    {
+      "run": 5,
+      "bytes_mb": 0.307231,
+      "seconds": 3.579206583,
+      "requests": 14,
+      "origin_count": 2
+    },
+    {
+      "run": 6,
+      "bytes_mb": 0.122296,
+      "seconds": 2.8153460839999997,
+      "requests": 10,
+      "origin_count": 2
+    },
+    {
+      "run": 7,
+      "bytes_mb": 0.306944,
+      "seconds": 3.399873333,
+      "requests": 14,
+      "origin_count": 2
+    },
+    {
+      "run": 8,
+      "bytes_mb": 0.122593,
+      "seconds": 2.704201834,
+      "requests": 10,
+      "origin_count": 2
+    },
+    {
+      "run": 9,
+      "bytes_mb": 0.122803,
+      "seconds": 2.6897508329999997,
+      "requests": 10,
+      "origin_count": 2
+    },
+    {
+      "run": 10,
+      "bytes_mb": 0.307342,
+      "seconds": 3.430291083,
+      "requests": 14,
+      "origin_count": 2
+    }
+  ],
+  "test_error_table": [
+    {
+      "site": "iana",
+      "seconds_mean": 4.8473783084,
+      "baseline_pred_seconds": 0.18750457603316156,
+      "model_pred_seconds": -4.502085235045879,
+      "model_abs_error_seconds": 9.349463543445879,
+      "baseline_abs_error_seconds": 4.659873732366838
+    },
+    {
+      "site": "kernel",
+      "seconds_mean": 2.5476823334,
+      "baseline_pred_seconds": 0.01980173816527224,
+      "model_pred_seconds": 3.2217301399103278,
+      "model_abs_error_seconds": 0.6740478065103277,
+      "baseline_abs_error_seconds": 2.527880595234728
+    },
+    {
+      "site": "rust",
+      "seconds_mean": 3.2093729916,
+      "baseline_pred_seconds": 0.025748203947270284,
+      "model_pred_seconds": 3.9611129292802385,
+      "model_abs_error_seconds": 0.7517399376802385,
+      "baseline_abs_error_seconds": 3.1836247876527297
+    }
+  ],
+  "speed_mbps": {
+    "n": 10,
+    "mean": 98.99850122440242,
+    "sd": 6.869178650317771,
+    "ci95_low": 94.08492823151366,
+    "ci95_high": 103.91207421729118,
+    "ci95_half": 4.913572992888756
+  },
+  "target_site": {
+    "site": "dfki",
+    "url": "https://www.dfki.de/",
+    "split": "train",
+    "runs": 10,
+    "seconds": {
+      "n": 10,
+      "mean": 3.1478680124999996,
+      "sd": 0.39249918632731884,
+      "ci95_low": 2.867110515884373,
+      "ci95_high": 3.4286255091156264,
+      "ci95_half": 0.28075749661562655
+    },
+    "bytes_encoded": {
+      "n": 10,
+      "mean": 215028.8,
+      "sd": 97061.02750766883,
+      "ci95_low": 145600.34753113723,
+      "ci95_high": 284457.25246886275,
+      "ci95_half": 69428.45246886276
+    },
+    "requests": {
+      "n": 10,
+      "mean": 12,
+      "sd": 2.1081851067789197,
+      "ci95_low": 10.492,
+      "ci95_high": 13.508,
+      "ci95_half": 1.508
+    },
+    "origin_count": {
+      "n": 10,
+      "mean": 2,
+      "sd": 0,
+      "ci95_low": 2,
+      "ci95_high": 2,
+      "ci95_half": 0
+    },
+    "seconds_mean": 3.1478680124999996,
+    "bytes_mean": 215028.8,
+    "requests_mean": 12,
+    "origin_count_mean": 2,
+    "site_throughput_mbps": 0.5464747547130521,
+    "s_over_c_seconds": 0.01737632770925198,
+    "c_to_site_ratio": 181.15841650614848,
+    "model_pred_seconds": 3.1478680124999956,
+    "baseline_pred_seconds": 0.01737632770925198,
+    "model_abs_error_seconds": 3.9968028886505635e-15,
+    "baseline_abs_error_seconds": 3.130491684790748
+  },
+  "target_rates_mbps": {
+    "n": 10,
+    "mean": 0.5267783033380508,
+    "sd": 0.1831288350650662,
+    "ci95_low": 0.39578492785592334,
+    "ci95_high": 0.6577716788201782,
+    "ci95_half": 0.1309933754821274
+  },
+  "welch_c_minus_site_rate_mbps": {
+    "diff": 98.47172292106437,
+    "df": 9.012793109828799,
+    "ci95_low": 93.63028602133474,
+    "ci95_high": 103.313159820794,
+    "ci95_half": 4.841436899729636
+  },
+  "sites": [
+    {
+      "site": "dfki",
+      "url": "https://www.dfki.de/",
+      "split": "train",
+      "runs": 10,
+      "seconds": {
+        "n": 10,
+        "mean": 3.1478680124999996,
+        "sd": 0.39249918632731884,
+        "ci95_low": 2.867110515884373,
+        "ci95_high": 3.4286255091156264,
+        "ci95_half": 0.28075749661562655
+      },
+      "bytes_encoded": {
+        "n": 10,
+        "mean": 215028.8,
+        "sd": 97061.02750766883,
+        "ci95_low": 145600.34753113723,
+        "ci95_high": 284457.25246886275,
+        "ci95_half": 69428.45246886276
+      },
+      "requests": {
+        "n": 10,
+        "mean": 12,
+        "sd": 2.1081851067789197,
+        "ci95_low": 10.492,
+        "ci95_high": 13.508,
+        "ci95_half": 1.508
+      },
+      "origin_count": {
+        "n": 10,
+        "mean": 2,
+        "sd": 0,
+        "ci95_low": 2,
+        "ci95_high": 2,
+        "ci95_half": 0
+      },
+      "seconds_mean": 3.1478680124999996,
+      "bytes_mean": 215028.8,
+      "requests_mean": 12,
+      "origin_count_mean": 2,
+      "site_throughput_mbps": 0.5464747547130521,
+      "s_over_c_seconds": 0.01737632770925198,
+      "c_to_site_ratio": 181.15841650614848,
+      "model_pred_seconds": 3.1478680124999956,
+      "baseline_pred_seconds": 0.01737632770925198,
+      "model_abs_error_seconds": 3.9968028886505635e-15,
+      "baseline_abs_error_seconds": 3.130491684790748
+    },
+    {
+      "site": "example",
+      "url": "https://example.com/",
+      "split": "train",
+      "runs": 5,
+      "seconds": {
+        "n": 5,
+        "mean": 2.5941310665999997,
+        "sd": 0.2983200523327996,
+        "ci95_low": 2.22377718039936,
+        "ci95_high": 2.9644849528006394,
+        "ci95_half": 0.3703538862006397
+      },
+      "bytes_encoded": {
+        "n": 5,
+        "mean": 184680.2,
+        "sd": 13.065221008463654,
+        "ci95_low": 184663.9799861702,
+        "ci95_high": 184696.42001382983,
+        "ci95_half": 16.220013829833807
+      },
+      "requests": {
+        "n": 5,
+        "mean": 6,
+        "sd": 0,
+        "ci95_low": 6,
+        "ci95_high": 6,
+        "ci95_half": 0
+      },
+      "origin_count": {
+        "n": 5,
+        "mean": 1,
+        "sd": 0,
+        "ci95_low": 1,
+        "ci95_high": 1,
+        "ci95_half": 0
+      },
+      "seconds_mean": 2.5941310665999997,
+      "bytes_mean": 184680.2,
+      "requests_mean": 6,
+      "origin_count_mean": 1,
+      "site_throughput_mbps": 0.569532364429223,
+      "s_over_c_seconds": 0.014923878460049065,
+      "c_to_site_ratio": 173.82418876865282,
+      "model_pred_seconds": 2.594131066600009,
+      "baseline_pred_seconds": 0.014923878460049065,
+      "model_abs_error_seconds": 9.325873406851315e-15,
+      "baseline_abs_error_seconds": 2.5792071881399505
+    },
+    {
+      "site": "iana",
+      "url": "https://www.iana.org/",
+      "split": "test",
+      "runs": 5,
+      "seconds": {
+        "n": 5,
+        "mean": 4.8473783084,
+        "sd": 1.0426603470215914,
+        "ci95_low": 3.5529520420893146,
+        "ci95_high": 6.141804574710685,
+        "ci95_half": 1.294426266310685
+      },
+      "bytes_encoded": {
+        "n": 5,
+        "mean": 2320334,
+        "sd": 148539.03395404186,
+        "ci95_low": 2135927.9969600234,
+        "ci95_high": 2504740.0030399766,
+        "ci95_half": 184406.00303997644
+      },
+      "requests": {
+        "n": 5,
+        "mean": 14.8,
+        "sd": 5.890670590009257,
+        "ci95_low": 7.486938982888219,
+        "ci95_high": 22.113061017111782,
+        "ci95_half": 7.313061017111782
+      },
+      "origin_count": {
+        "n": 5,
+        "mean": 3.2,
+        "sd": 1.6431676725154984,
+        "ci95_low": 1.1600649422101696,
+        "ci95_high": 5.239935057789831,
+        "ci95_half": 2.0399350577898305
+      },
+      "seconds_mean": 4.8473783084,
+      "bytes_mean": 2320334,
+      "requests_mean": 14.8,
+      "origin_count_mean": 3.2,
+      "site_throughput_mbps": 3.8294250662946667,
+      "s_over_c_seconds": 0.18750457603316156,
+      "c_to_site_ratio": 25.85205337891437,
+      "model_pred_seconds": -4.502085235045879,
+      "baseline_pred_seconds": 0.18750457603316156,
+      "model_abs_error_seconds": 9.349463543445879,
+      "baseline_abs_error_seconds": 4.659873732366838
+    },
+    {
+      "site": "kernel",
+      "url": "https://www.kernel.org/",
+      "split": "test",
+      "runs": 5,
+      "seconds": {
+        "n": 5,
+        "mean": 2.5476823334,
+        "sd": 0.5371323345109962,
+        "ci95_low": 1.8808513713691664,
+        "ci95_high": 3.2145132954308338,
+        "ci95_half": 0.6668309620308336
+      },
+      "bytes_encoded": {
+        "n": 5,
+        "mean": 245042.8,
+        "sd": 82422.59878940969,
+        "ci95_low": 142718.03324794682,
+        "ci95_high": 347367.56675205316,
+        "ci95_half": 102324.76675205318
+      },
+      "requests": {
+        "n": 5,
+        "mean": 18.2,
+        "sd": 1.7888543819998315,
+        "ci95_low": 15.9792,
+        "ci95_high": 20.4208,
+        "ci95_half": 2.220799999999999
+      },
+      "origin_count": {
+        "n": 5,
+        "mean": 1,
+        "sd": 0,
+        "ci95_low": 1,
+        "ci95_high": 1,
+        "ci95_half": 0
+      },
+      "seconds_mean": 2.5476823334,
+      "bytes_mean": 245042.8,
+      "requests_mean": 18.2,
+      "origin_count_mean": 1,
+      "site_throughput_mbps": 0.7694610800962113,
+      "s_over_c_seconds": 0.01980173816527224,
+      "c_to_site_ratio": 128.65953039759194,
+      "model_pred_seconds": 3.2217301399103278,
+      "baseline_pred_seconds": 0.01980173816527224,
+      "model_abs_error_seconds": 0.6740478065103277,
+      "baseline_abs_error_seconds": 2.527880595234728
+    },
+    {
+      "site": "python",
+      "url": "https://www.python.org/",
+      "split": "train",
+      "runs": 5,
+      "seconds": {
+        "n": 5,
+        "mean": 3.3490364336,
+        "sd": 0.3216091273732311,
+        "ci95_low": 2.949769977225834,
+        "ci95_high": 3.7483028899741657,
+        "ci95_half": 0.399266456374166
+      },
+      "bytes_encoded": {
+        "n": 5,
+        "mean": 732891.2,
+        "sd": 116471.06182953772,
+        "ci95_low": 588296.4600850203,
+        "ci95_high": 877485.9399149796,
+        "ci95_half": 144594.73991497964
+      },
+      "requests": {
+        "n": 5,
+        "mean": 29.2,
+        "sd": 1.7888543819998317,
+        "ci95_low": 26.9792,
+        "ci95_high": 31.4208,
+        "ci95_half": 2.2207999999999997
+      },
+      "origin_count": {
+        "n": 5,
+        "mean": 6,
+        "sd": 0,
+        "ci95_low": 6,
+        "ci95_high": 6,
+        "ci95_half": 0
+      },
+      "seconds_mean": 3.3490364336,
+      "bytes_mean": 732891.2,
+      "requests_mean": 29.2,
+      "origin_count_mean": 6,
+      "site_throughput_mbps": 1.7506914947764574,
+      "s_over_c_seconds": 0.05922442792047826,
+      "c_to_site_ratio": 56.548227668772306,
+      "model_pred_seconds": 3.3490364336000007,
+      "baseline_pred_seconds": 0.05922442792047826,
+      "model_abs_error_seconds": 8.881784197001252e-16,
+      "baseline_abs_error_seconds": 3.2898120056795217
+    },
+    {
+      "site": "rust",
+      "url": "https://www.rust-lang.org/",
+      "split": "test",
+      "runs": 5,
+      "seconds": {
+        "n": 5,
+        "mean": 3.2093729916,
+        "sd": 0.05981091797860518,
+        "ci95_low": 3.1351198338340827,
+        "ci95_high": 3.2836261493659173,
+        "ci95_half": 0.0742531577659175
+      },
+      "bytes_encoded": {
+        "n": 5,
+        "mean": 318629.2,
+        "sd": 281.05017345662674,
+        "ci95_low": 318280.2860629613,
+        "ci95_high": 318978.1139370387,
+        "ci95_half": 348.9139370386914
+      },
+      "requests": {
+        "n": 5,
+        "mean": 29.2,
+        "sd": 0.4472135954999579,
+        "ci95_low": 28.6448,
+        "ci95_high": 29.7552,
+        "ci95_half": 0.5551999999999999
+      },
+      "origin_count": {
+        "n": 5,
+        "mean": 2,
+        "sd": 0,
+        "ci95_low": 2,
+        "ci95_high": 2,
+        "ci95_half": 0
+      },
+      "seconds_mean": 3.2093729916,
+      "bytes_mean": 318629.2,
+      "requests_mean": 29.2,
+      "origin_count_mean": 2,
+      "site_throughput_mbps": 0.7942466041409557,
+      "s_over_c_seconds": 0.025748203947270284,
+      "c_to_site_ratio": 124.64453824322938,
+      "model_pred_seconds": 3.9611129292802385,
+      "baseline_pred_seconds": 0.025748203947270284,
+      "model_abs_error_seconds": 0.7517399376802385,
+      "baseline_abs_error_seconds": 3.1836247876527297
+    },
+    {
+      "site": "wikipedia",
+      "url": "https://www.wikipedia.org/",
+      "split": "train",
+      "runs": 5,
+      "seconds": {
+        "n": 5,
+        "mean": 2.6283272332000003,
+        "sd": 0.07424937061319263,
+        "ci95_low": 2.5361492426843957,
+        "ci95_high": 2.720505223715605,
+        "ci95_half": 0.09217799051560457
+      },
+      "bytes_encoded": {
+        "n": 5,
+        "mean": 267065.6,
+        "sd": 189.5120048967875,
+        "ci95_low": 266830.32749000157,
+        "ci95_high": 267300.8725099984,
+        "ci95_half": 235.27250999842713
+      },
+      "requests": {
+        "n": 5,
+        "mean": 11,
+        "sd": 0,
+        "ci95_low": 11,
+        "ci95_high": 11,
+        "ci95_half": 0
+      },
+      "origin_count": {
+        "n": 5,
+        "mean": 1,
+        "sd": 0,
+        "ci95_low": 1,
+        "ci95_high": 1,
+        "ci95_half": 0
+      },
+      "seconds_mean": 2.6283272332000003,
+      "bytes_mean": 267065.6,
+      "requests_mean": 11,
+      "origin_count_mean": 1,
+      "site_throughput_mbps": 0.8128838650729084,
+      "s_over_c_seconds": 0.02158138530963297,
+      "c_to_site_ratio": 121.78677112200171,
+      "model_pred_seconds": 2.628327233199993,
+      "baseline_pred_seconds": 0.02158138530963297,
+      "model_abs_error_seconds": 7.105427357601002e-15,
+      "baseline_abs_error_seconds": 2.6067458478903673
+    }
+  ],
+  "model": {
+    "coefficients": {
+      "alpha_seconds": 2.637454245735044,
+      "origin_seconds": 0.24764302420329612,
+      "request_seconds": 0.07058384197442691,
+      "s_over_c_weight": -47.874234375300816
+    },
+    "train_metrics": {
+      "mae": 5.329070518200751e-15,
+      "rmse": 6.209313709475223e-15,
+      "mape": 1.9583204958653541e-13,
+      "baseline_mae": 2.901564181625147,
+      "baseline_rmse": 2.9184874017247187
+    },
+    "test_metrics": {
+      "mae": 3.591750429212148,
+      "rmse": 5.429300812246712,
+      "mape": 80.91908787234715,
+      "baseline_mae": 3.457126371751432,
+      "baseline_rmse": 3.570250705199082
+    }
+  }
+}

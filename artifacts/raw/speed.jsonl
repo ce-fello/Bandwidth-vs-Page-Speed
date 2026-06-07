@@ -1,0 +1,10 @@
+{"run":1,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":4.056139542,"mbps":98.61593662104832,"started_at_utc":"2026-06-07T18:48:26.210106Z"}
+{"run":2,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":3.840735542,"mbps":104.14671763411926,"started_at_utc":"2026-06-07T18:48:32.267706Z"}
+{"run":3,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":3.792677875,"mbps":105.46637842266001,"started_at_utc":"2026-06-07T18:48:38.109655Z"}
+{"run":4,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":4.0128945,"mbps":99.6786733366651,"started_at_utc":"2026-06-07T18:48:43.903571Z"}
+{"run":5,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":4.713567917,"mbps":84.86140584871094,"started_at_utc":"2026-06-07T18:48:49.917787Z"}
+{"run":6,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":4.151965666,"mbps":96.33991034067478,"started_at_utc":"2026-06-07T18:48:56.632575Z"}
+{"run":7,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":4.419618375,"mbps":90.50555185095592,"started_at_utc":"2026-06-07T18:49:02.785903Z"}
+{"run":8,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":3.769155708,"mbps":106.12456236578487,"started_at_utc":"2026-06-07T18:49:09.206759Z"}
+{"run":9,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":3.986476875,"mbps":100.33922497041952,"started_at_utc":"2026-06-07T18:49:14.977174Z"}
+{"run":10,"url":"https://speed.cloudflare.com/__down?bytes=50000000","bytes":50000000,"seconds":3.849609209,"mbps":103.90665085298532,"started_at_utc":"2026-06-07T18:49:20.964896Z"}
